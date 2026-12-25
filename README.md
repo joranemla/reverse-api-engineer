@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://joranemla.github.io/reverse-api-engineer/"><img src="docs/assets/banner.svg" alt="reverse-api-engineer" width="100%"></a>
+  <a href="https://joranemla.github.io/reverse-api-engineer/"><img src="https://github.com/joranemla/reverse-api-engineer/raw/main/docs/assets/banner.svg" alt="reverse-api-engineer" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://joranemla.github.io/reverse-api-engineer/"><b>⬆ Essential Tutorial Docs</b></a></p>
